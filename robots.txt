@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hfypogt86.github.io/sitemap.xml
